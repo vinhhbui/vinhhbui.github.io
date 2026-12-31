@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="A concise archive of Vinh Bui's public AI, computer vision, data, and web development projects." />
+    content="Selected flagship systems and archive repositories from Vinh Bui across @vinhhbui and @vbwork2 — on-device speech AI, computer vision, 3D ADAS, RAG, and web engineering." />
   <meta name="theme-color" content="#f4f1e8" />
   <meta property="og:title" content="Projects — Vinh Bui" />
   <meta property="og:description"
@@ -46,19 +46,19 @@
     <header class="page-hero">
       <div class="container page-hero-grid">
         <div>
-          <p class="eyebrow">Public work · GitHub first</p>
+          <p class="eyebrow">Selected work · @vinhhbui &amp; @vbwork2</p>
           <h1>Project <span>archive.</span></h1>
         </div>
-        <p class="page-intro"><strong>Short here. Detailed in the repository.</strong>Each entry gives enough context
+        <p class="page-intro"><strong>Short here. Detailed in the repository.</strong> Each entry gives enough context
           for a quick scan, then points directly to the source and documentation on GitHub.</p>
       </div>
     </header>
 
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track">
-        <span>Applied AI</span><span>Computer Vision</span><span>Language AI</span><span>Data</span>
-        <span>Algorithms</span><span>Web Products</span><span>Applied AI</span><span>Computer Vision</span>
-        <span>Language AI</span><span>Data</span><span>Algorithms</span><span>Web Products</span>
+        <span>Applied AI</span><span>On-Device Speech AI</span><span>Computer Vision</span><span>3D ADAS</span>
+        <span>Grounded RAG</span><span>AI Research</span><span>Applied AI</span><span>On-Device Speech AI</span>
+        <span>Computer Vision</span><span>3D ADAS</span><span>Grounded RAG</span><span>AI Research</span>
       </div>
     </div>
 
@@ -74,9 +74,44 @@
         </div>
 
         <div class="project-grid archive-grid">
+          <article class="project-card reveal" id="bsr-meeting">
+            <div>
+              <p class="project-index">01 · On-Device Speech AI</p>
+              <h3>bsr-meeting</h3>
+              <p>100% on-device Vietnamese–English meeting assistant with strict zero-network privacy,
+                citation-grounded minutes, and Snapdragon NPU target.</p>
+              <div class="project-meta"><span>Rust</span><span>ASR</span><span>Edge AI</span></div>
+            </div>
+            <span class="text-status">Private · Active</span>
+          </article>
+
+          <article class="project-card reveal" id="market-trendbc2">
+            <div>
+              <p class="project-index">02 · Applied AI &amp; RAG</p>
+              <h3>Market-TrendBC2</h3>
+              <p>Multilingual market intelligence pipeline (VI/EN/ZH/KO/JA → VI) with publish gates, Streamlit
+                dashboard, weekly briefs, and grounded Q&amp;A.</p>
+              <div class="project-meta"><span>Python</span><span>Playwright</span><span>Streamlit</span><span>RAG</span></div>
+            </div>
+            <a class="text-link" href="https://github.com/vbwork2/Market-TrendBC2" target="_blank"
+              rel="noreferrer">View repository</a>
+          </article>
+
+          <article class="project-card reveal" id="gipbench">
+            <div>
+              <p class="project-index">03 · Speech AI Research</p>
+              <h3>Gipbench</h3>
+              <p>Modular benchmark and fine-tuning pipeline for Vietnamese–English code-switching ASR (Gipformer 1.5)
+                with SHA-256 dataset contracts and ONNX artifacts.</p>
+              <div class="project-meta"><span>Python</span><span>ONNX</span><span>ASR</span></div>
+            </div>
+            <a class="text-link" href="https://github.com/vbwork2/Gipbench" target="_blank"
+              rel="noreferrer">View repository</a>
+          </article>
+
           <article class="project-card reveal" id="rip-current">
             <div>
-              <p class="project-index">01 · Safety AI</p>
+              <p class="project-index">04 · Safety Computer Vision</p>
               <h3>Rip Current Vision</h3>
               <p>Detection experiments for hazardous rip currents using segmentation and bounding-box models.</p>
               <div class="project-meta"><span>Python</span><span>YOLO</span><span>Computer Vision</span></div>
@@ -85,9 +120,20 @@
               rel="noreferrer">View repository</a>
           </article>
 
+          <article class="project-card reveal" id="p-115">
+            <div>
+              <p class="project-index">05 · 3D ADAS Data Platform</p>
+              <h3>Automotive 3D Data Hub (P-115)</h3>
+              <p>Multi-sensor ADAS 3D dataset lifecycle platform covering ingestion, quality/anonymization, catalog
+                &amp; vector search, review, and reproducible releases.</p>
+              <div class="project-meta"><span>FastAPI</span><span>LangGraph</span><span>PostgreSQL</span><span>Qdrant</span></div>
+            </div>
+            <span class="text-status">Private · System Build</span>
+          </article>
+
           <article class="project-card reveal" id="traffic-sign">
             <div>
-              <p class="project-index">02 · Vision system</p>
+              <p class="project-index">06 · Vision system</p>
               <h3>Traffic Sign Detection</h3>
               <p>Detection, localization, and classification of traffic signs from images and video streams.</p>
               <div class="project-meta"><span>Python</span><span>Deep Learning</span><span>Detection</span></div>
@@ -98,7 +144,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">03 · Language AI</p>
+              <p class="project-index">07 · Language AI</p>
               <h3>LLM RAG</h3>
               <p>Experiments around retrieval-augmented generation and practical LLM workflows.</p>
               <div class="project-meta"><span>RAG</span><span>LLM</span><span>Notebook</span></div>
@@ -109,7 +155,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">04 · Language AI</p>
+              <p class="project-index">08 · Language AI</p>
               <h3>Vietnamese Text Restoration</h3>
               <p>An LSTM-based workflow for Vietnamese spelling correction and diacritic restoration.</p>
               <div class="project-meta"><span>LSTM</span><span>NLP</span><span>Notebook</span></div>
@@ -120,7 +166,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">05 · NLP</p>
+              <p class="project-index">09 · NLP</p>
               <h3>Aspect Sentiment Analysis</h3>
               <p>Identifies aspects in text and classifies the sentiment expressed toward each one.</p>
               <div class="project-meta"><span>ABSA</span><span>NLP</span><span>Modeling</span></div>
@@ -131,7 +177,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">06 · Data analysis</p>
+              <p class="project-index">10 · Data analysis</p>
               <h3>USDA Nutrition Analysis</h3>
               <p>Data exploration that evaluates nutrition information for safer meal recommendations.</p>
               <div class="project-meta"><span>Data Analysis</span><span>USDA</span><span>Notebook</span></div>
@@ -142,7 +188,7 @@
 
           <article class="project-card reveal" id="hotel-platform">
             <div>
-              <p class="project-index">07 · Full stack</p>
+              <p class="project-index">11 · Full stack</p>
               <h3>Hotel Management Platform</h3>
               <p>A hotel operations and online booking system built around common reservation workflows.</p>
               <div class="project-meta"><span>PHP</span><span>MySQL</span><span>Booking</span></div>
@@ -153,7 +199,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">08 · Web product</p>
+              <p class="project-index">12 · Web product</p>
               <h3>Tet Store</h3>
               <p>An e-commerce, editorial, and inventory experience for a small seasonal food business.</p>
               <div class="project-meta"><span>TypeScript</span><span>Commerce</span><span>Product</span></div>
@@ -164,7 +210,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">09 · AI web app</p>
+              <p class="project-index">13 · AI web app</p>
               <h3>FaceFeel</h3>
               <p>A real-time web experience that reads facial expressions and recommends music for the mood.</p>
               <div class="project-meta"><span>JavaScript</span><span>Webcam</span><span>AI Interface</span></div>
@@ -175,18 +221,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">10 · Collaboration product</p>
-              <h3>MatesUp</h3>
-              <p>A product concept for sharing ideas, finding collaborators, and developing projects together.</p>
-              <div class="project-meta"><span>Product</span><span>Community</span><span>Collaboration</span></div>
-            </div>
-            <a class="text-link" href="https://github.com/vinhhbui/mates-up" target="_blank"
-              rel="noreferrer">View repository</a>
-          </article>
-
-          <article class="project-card reveal">
-            <div>
-              <p class="project-index">11 · Algorithms</p>
+              <p class="project-index">14 · Algorithms</p>
               <h3>Pacman A Star</h3>
               <p>A Pygame agent that uses A Star search to find an efficient route through a maze.</p>
               <div class="project-meta"><span>Python</span><span>Pygame</span><span>Pathfinding</span></div>
@@ -197,7 +232,7 @@
 
           <article class="project-card reveal">
             <div>
-              <p class="project-index">12 · AI foundations</p>
+              <p class="project-index">15 · AI foundations</p>
               <h3>Forward Chaining Logic</h3>
               <p>An implementation of forward chaining for reasoning with propositional logic.</p>
               <div class="project-meta"><span>Logic</span><span>Reasoning</span><span>Notebook</span></div>
@@ -216,6 +251,8 @@
           <div class="button-row">
             <a class="button" href="https://github.com/vinhhbui?tab=repositories" target="_blank"
               rel="noreferrer">See every repository</a>
+            <a class="button" href="https://github.com/vbwork2?tab=repositories" target="_blank"
+              rel="noreferrer">Explore @vbwork2</a>
             <a class="button" href="mailto:buiquangvinh.work@gmail.com">Start a conversation</a>
           </div>
         </div>
@@ -231,6 +268,7 @@
               <a href="mailto:buiquangvinh.work@gmail.com">Email</a>
               <a href="https://www.linkedin.com/in/vinhh-bui/" target="_blank" rel="noreferrer">LinkedIn</a>
               <a href="https://github.com/vinhhbui" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://github.com/vbwork2" target="_blank" rel="noreferrer">Workspace (@vbwork2)</a>
             </div>
             <p class="footer-note">Vinh Bui · <span data-current-year></span></p>
           </div>
