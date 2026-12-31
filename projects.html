@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
     content="Selected flagship systems and archive repositories from Vinh Bui across @vinhhbui and @vbwork2 — on-device speech AI, computer vision, 3D ADAS, RAG, and web engineering." />
-  <meta name="theme-color" content="#f4f1e8" />
+  <meta name="theme-color" content="#000000" />
   <meta property="og:title" content="Projects — Vinh Bui" />
   <meta property="og:description"
     content="A focused archive of practical AI systems, data work, algorithms, and web products." />
@@ -18,6 +18,12 @@
     content="A focused archive of practical AI systems, data work, algorithms, and web products." />
   <meta name="twitter:image" content="assets/og-portfolio-v2.png" />
   <title>Projects — Vinh Bui</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="assets/site.css" />
   <script src="assets/site.js" defer></script>
 </head>
@@ -27,7 +33,7 @@
 
   <header class="site-header">
     <nav class="container nav-shell" aria-label="Main navigation">
-      <a class="brand" href="index.html" aria-label="Vinh Bui home">Vinh<span>.</span></a>
+      <a class="brand" href="index.html" aria-label="vinhhbui.os home">vinhhbui.os</a>
       <ul class="nav-links" id="nav-links">
         <li><a href="#projects" aria-current="page">Work</a></li>
         <li><a href="index.html#hackathons">Hackathons</a></li>
@@ -35,7 +41,7 @@
         <li><a href="blog.html">Notes</a></li>
       </ul>
       <div class="nav-actions">
-        <button class="theme-toggle" type="button" aria-label="Switch color theme">Dark</button>
+        <button class="theme-toggle" type="button" aria-label="Switch color theme">Light</button>
         <a class="nav-contact" href="mailto:buiquangvinh.work@gmail.com">Say hello</a>
         <button class="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
       </div>
@@ -66,7 +72,7 @@
       <div class="container">
         <div class="archive-toolbar reveal">
           <div>
-            <p class="section-kicker">Selected public repositories</p>
+            <p class="section-kicker">Flagship &amp; public repositories</p>
             <h2>Work you can inspect.</h2>
           </div>
           <p>Projects are grouped as one browsable collection so reviewers can compare problem areas, tools, and
@@ -75,170 +81,198 @@
 
         <div class="project-grid archive-grid">
           <article class="project-card reveal" id="bsr-meeting">
-            <div>
-              <p class="project-index">01 · On-Device Speech AI</p>
-              <h3>bsr-meeting</h3>
-              <p>100% on-device Vietnamese–English meeting assistant with strict zero-network privacy,
-                citation-grounded minutes, and Snapdragon NPU target.</p>
-              <div class="project-meta"><span>Rust</span><span>ASR</span><span>Edge AI</span></div>
+            <div class="card-bar"><span class="os-bar-title">01_bsr_meeting.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">01 · On-Device Speech AI</p>
+                <h3>bsr-meeting</h3>
+                <p>100% on-device Vietnamese–English meeting assistant with strict zero-network privacy, citation-grounded minutes, and Snapdragon NPU target.</p>
+                <div class="project-meta"><span>Rust</span><span>ASR</span><span>Edge AI</span></div>
+              </div>
+              <span class="text-status">Private · Active</span>
             </div>
-            <span class="text-status">Private · Active</span>
           </article>
 
           <article class="project-card reveal" id="market-trendbc2">
-            <div>
-              <p class="project-index">02 · Applied AI &amp; RAG</p>
-              <h3>Market-TrendBC2</h3>
-              <p>Multilingual market intelligence pipeline (VI/EN/ZH/KO/JA → VI) with publish gates, Streamlit
-                dashboard, weekly briefs, and grounded Q&amp;A.</p>
-              <div class="project-meta"><span>Python</span><span>Playwright</span><span>Streamlit</span><span>RAG</span></div>
+            <div class="card-bar"><span class="os-bar-title">02_market_trend.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">02 · Applied AI &amp; RAG</p>
+                <h3>Market-TrendBC2</h3>
+                <p>Multilingual market intelligence pipeline (VI/EN/ZH/KO/JA → VI) with publish gates, Streamlit dashboard, weekly briefs, and grounded Q&amp;A.</p>
+                <div class="project-meta"><span>Python</span><span>Playwright</span><span>Streamlit</span><span>RAG</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vbwork2/Market-TrendBC2" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vbwork2/Market-TrendBC2" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal" id="gipbench">
-            <div>
-              <p class="project-index">03 · Speech AI Research</p>
-              <h3>Gipbench</h3>
-              <p>Modular benchmark and fine-tuning pipeline for Vietnamese–English code-switching ASR (Gipformer 1.5)
-                with SHA-256 dataset contracts and ONNX artifacts.</p>
-              <div class="project-meta"><span>Python</span><span>ONNX</span><span>ASR</span></div>
+            <div class="card-bar"><span class="os-bar-title">03_gipbench.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">03 · Speech AI Research</p>
+                <h3>Gipbench</h3>
+                <p>Modular benchmark and fine-tuning pipeline for Vietnamese–English code-switching ASR (Gipformer 1.5) with SHA-256 dataset contracts and ONNX artifacts.</p>
+                <div class="project-meta"><span>Python</span><span>ONNX</span><span>ASR</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vbwork2/Gipbench" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vbwork2/Gipbench" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal" id="rip-current">
-            <div>
-              <p class="project-index">04 · Safety Computer Vision</p>
-              <h3>Rip Current Vision</h3>
-              <p>Detection experiments for hazardous rip currents using segmentation and bounding-box models.</p>
-              <div class="project-meta"><span>Python</span><span>YOLO</span><span>Computer Vision</span></div>
+            <div class="card-bar"><span class="os-bar-title">04_rip_vision.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">04 · Safety Computer Vision</p>
+                <h3>Rip Current Vision</h3>
+                <p>Detection experiments for hazardous rip currents using segmentation and bounding-box models.</p>
+                <div class="project-meta"><span>Python</span><span>YOLO</span><span>Computer Vision</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/rip-uav" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/rip-uav" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal" id="p-115">
-            <div>
-              <p class="project-index">05 · 3D ADAS Data Platform</p>
-              <h3>Automotive 3D Data Hub (P-115)</h3>
-              <p>Multi-sensor ADAS 3D dataset lifecycle platform covering ingestion, quality/anonymization, catalog
-                &amp; vector search, review, and reproducible releases.</p>
-              <div class="project-meta"><span>FastAPI</span><span>LangGraph</span><span>PostgreSQL</span><span>Qdrant</span></div>
+            <div class="card-bar"><span class="os-bar-title">05_p115_datahub.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">05 · 3D ADAS Data Platform</p>
+                <h3>Automotive 3D Data Hub (P-115)</h3>
+                <p>Multi-sensor ADAS 3D dataset lifecycle platform covering ingestion, quality/anonymization, catalog &amp; vector search, review, and reproducible releases.</p>
+                <div class="project-meta"><span>FastAPI</span><span>LangGraph</span><span>PostgreSQL</span><span>Qdrant</span></div>
+              </div>
+              <span class="text-status">Private · System Build</span>
             </div>
-            <span class="text-status">Private · System Build</span>
           </article>
 
           <article class="project-card reveal" id="traffic-sign">
-            <div>
-              <p class="project-index">06 · Vision system</p>
-              <h3>Traffic Sign Detection</h3>
-              <p>Detection, localization, and classification of traffic signs from images and video streams.</p>
-              <div class="project-meta"><span>Python</span><span>Deep Learning</span><span>Detection</span></div>
+            <div class="card-bar"><span class="os-bar-title">06_traffic_sign.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">06 · Vision system</p>
+                <h3>Traffic Sign Detection</h3>
+                <p>Detection, localization, and classification of traffic signs from images and video streams.</p>
+                <div class="project-meta"><span>Python</span><span>Deep Learning</span><span>Detection</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/sign-traffic-detect" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/sign-traffic-detect" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">07 · Language AI</p>
-              <h3>LLM RAG</h3>
-              <p>Experiments around retrieval-augmented generation and practical LLM workflows.</p>
-              <div class="project-meta"><span>RAG</span><span>LLM</span><span>Notebook</span></div>
+            <div class="card-bar"><span class="os-bar-title">07_llm_rag.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">07 · Language AI</p>
+                <h3>LLM RAG</h3>
+                <p>Experiments around retrieval-augmented generation and practical LLM workflows.</p>
+                <div class="project-meta"><span>RAG</span><span>LLM</span><span>Notebook</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/llm-rag" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/llm-rag" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">08 · Language AI</p>
-              <h3>Vietnamese Text Restoration</h3>
-              <p>An LSTM-based workflow for Vietnamese spelling correction and diacritic restoration.</p>
-              <div class="project-meta"><span>LSTM</span><span>NLP</span><span>Notebook</span></div>
+            <div class="card-bar"><span class="os-bar-title">08_vn_restore.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">08 · Language AI</p>
+                <h3>Vietnamese Text Restoration</h3>
+                <p>An LSTM-based workflow for Vietnamese spelling correction and diacritic restoration.</p>
+                <div class="project-meta"><span>LSTM</span><span>NLP</span><span>Notebook</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/asslp" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/asslp" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">09 · NLP</p>
-              <h3>Aspect Sentiment Analysis</h3>
-              <p>Identifies aspects in text and classifies the sentiment expressed toward each one.</p>
-              <div class="project-meta"><span>ABSA</span><span>NLP</span><span>Modeling</span></div>
+            <div class="card-bar"><span class="os-bar-title">09_absa.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">09 · NLP</p>
+                <h3>Aspect Sentiment Analysis</h3>
+                <p>Identifies aspects in text and classifies the sentiment expressed toward each one.</p>
+                <div class="project-meta"><span>ABSA</span><span>NLP</span><span>Modeling</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/absa" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/absa" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">10 · Data analysis</p>
-              <h3>USDA Nutrition Analysis</h3>
-              <p>Data exploration that evaluates nutrition information for safer meal recommendations.</p>
-              <div class="project-meta"><span>Data Analysis</span><span>USDA</span><span>Notebook</span></div>
+            <div class="card-bar"><span class="os-bar-title">10_usda_data.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">10 · Data analysis</p>
+                <h3>USDA Nutrition Analysis</h3>
+                <p>Data exploration that evaluates nutrition information for safer meal recommendations.</p>
+                <div class="project-meta"><span>Data Analysis</span><span>USDA</span><span>Notebook</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/dav_USDA_nutrious" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/dav_USDA_nutrious" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal" id="hotel-platform">
-            <div>
-              <p class="project-index">11 · Full stack</p>
-              <h3>Hotel Management Platform</h3>
-              <p>A hotel operations and online booking system built around common reservation workflows.</p>
-              <div class="project-meta"><span>PHP</span><span>MySQL</span><span>Booking</span></div>
+            <div class="card-bar"><span class="os-bar-title">11_hotel_sys.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">11 · Full stack</p>
+                <h3>Hotel Management Platform</h3>
+                <p>A hotel operations and online booking system built around common reservation workflows.</p>
+                <div class="project-meta"><span>PHP</span><span>MySQL</span><span>Booking</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/vinpearl-can-gio" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/vinpearl-can-gio" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">12 · Web product</p>
-              <h3>Tet Store</h3>
-              <p>An e-commerce, editorial, and inventory experience for a small seasonal food business.</p>
-              <div class="project-meta"><span>TypeScript</span><span>Commerce</span><span>Product</span></div>
+            <div class="card-bar"><span class="os-bar-title">12_tet_store.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">12 · Web product</p>
+                <h3>Tet Store</h3>
+                <p>An e-commerce, editorial, and inventory experience for a small seasonal food business.</p>
+                <div class="project-meta"><span>TypeScript</span><span>Commerce</span><span>Product</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/tet-store" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/tet-store" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">13 · AI web app</p>
-              <h3>FaceFeel</h3>
-              <p>A real-time web experience that reads facial expressions and recommends music for the mood.</p>
-              <div class="project-meta"><span>JavaScript</span><span>Webcam</span><span>AI Interface</span></div>
+            <div class="card-bar"><span class="os-bar-title">13_facefeel.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">13 · AI web app</p>
+                <h3>FaceFeel</h3>
+                <p>A real-time web experience that reads facial expressions and recommends music for the mood.</p>
+                <div class="project-meta"><span>JavaScript</span><span>Webcam</span><span>AI Interface</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/FaceFeel" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/FaceFeel" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">14 · Algorithms</p>
-              <h3>Pacman A Star</h3>
-              <p>A Pygame agent that uses A Star search to find an efficient route through a maze.</p>
-              <div class="project-meta"><span>Python</span><span>Pygame</span><span>Pathfinding</span></div>
+            <div class="card-bar"><span class="os-bar-title">14_pacman_astar.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">14 · Algorithms</p>
+                <h3>Pacman A Star</h3>
+                <p>A Pygame agent that uses A Star search to find an efficient route through a maze.</p>
+                <div class="project-meta"><span>Python</span><span>Pygame</span><span>Pathfinding</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/PacmanAstar" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/PacmanAstar" target="_blank"
-              rel="noreferrer">View repository</a>
           </article>
 
           <article class="project-card reveal">
-            <div>
-              <p class="project-index">15 · AI foundations</p>
-              <h3>Forward Chaining Logic</h3>
-              <p>An implementation of forward chaining for reasoning with propositional logic.</p>
-              <div class="project-meta"><span>Logic</span><span>Reasoning</span><span>Notebook</span></div>
+            <div class="card-bar"><span class="os-bar-title">15_forward_chain.exe</span><span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span></div>
+            <div class="card-inner">
+              <div>
+                <p class="project-index">15 · AI foundations</p>
+                <h3>Forward Chaining Logic</h3>
+                <p>An implementation of forward chaining for reasoning with propositional logic.</p>
+                <div class="project-meta"><span>Logic</span><span>Reasoning</span><span>Notebook</span></div>
+              </div>
+              <a class="text-link" href="https://github.com/vinhhbui/Forward-Chaining-in-Propositional-Logic" target="_blank" rel="noreferrer">View repository</a>
             </div>
-            <a class="text-link" href="https://github.com/vinhhbui/Forward-Chaining-in-Propositional-Logic"
-              target="_blank" rel="noreferrer">View repository</a>
           </article>
         </div>
       </div>
@@ -249,10 +283,8 @@
         <div class="archive-cta reveal">
           <h2>Need a different angle on the work?</h2>
           <div class="button-row">
-            <a class="button" href="https://github.com/vinhhbui?tab=repositories" target="_blank"
-              rel="noreferrer">See every repository</a>
-            <a class="button" href="https://github.com/vbwork2?tab=repositories" target="_blank"
-              rel="noreferrer">Explore @vbwork2</a>
+            <a class="button" href="https://github.com/vinhhbui?tab=repositories" target="_blank" rel="noreferrer">See every repository</a>
+            <a class="button" href="https://github.com/vbwork2?tab=repositories" target="_blank" rel="noreferrer">Explore @vbwork2</a>
             <a class="button" href="mailto:buiquangvinh.work@gmail.com">Start a conversation</a>
           </div>
         </div>
@@ -261,18 +293,24 @@
 
     <section class="contact" id="contact">
       <div class="container">
-        <div class="contact-card reveal">
-          <h2>See a useful fit? <span>Let's talk.</span></h2>
-          <div class="contact-row">
-            <div class="contact-links">
-              <a href="mailto:buiquangvinh.work@gmail.com">Email</a>
-              <a href="https://www.linkedin.com/in/vinhh-bui/" target="_blank" rel="noreferrer">LinkedIn</a>
-              <a href="https://github.com/vinhhbui" target="_blank" rel="noreferrer">GitHub</a>
-              <a href="https://github.com/vbwork2" target="_blank" rel="noreferrer">Workspace (@vbwork2)</a>
-            </div>
-            <p class="footer-note">Vinh Bui · <span data-current-year></span></p>
+        <div class="os-window reveal">
+          <div class="os-window-bar">
+            <span class="os-bar-title">contact.exe</span>
+            <span class="os-btns" aria-hidden="true"><i>_</i><i>□</i><i>×</i></span>
           </div>
-          <p class="privacy-note">Only professional contact channels are published on this website.</p>
+          <div class="contact-card">
+            <h2>See a useful fit? <span>Let's talk.</span></h2>
+            <div class="contact-row">
+              <div class="contact-links">
+                <a href="mailto:buiquangvinh.work@gmail.com">Email</a>
+                <a href="https://www.linkedin.com/in/vinhh-bui/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="https://github.com/vinhhbui" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="https://github.com/vbwork2" target="_blank" rel="noreferrer">Workspace (@vbwork2)</a>
+              </div>
+              <p class="footer-note">Vinh Bui · <span data-current-year></span></p>
+            </div>
+            <p class="privacy-note">Only professional contact channels are published on this website.</p>
+          </div>
         </div>
       </div>
     </section>
