@@ -396,6 +396,10 @@ section {
   transition: transform 180ms ease, border-color 180ms ease;
 }
 
+.project-card-featured {
+  grid-column: span 2;
+}
+
 .project-card:hover {
   border-color: color-mix(in srgb, var(--blue) 55%, var(--line));
   transform: translateY(-6px);
@@ -449,6 +453,15 @@ section {
   font-size: 0.84rem;
   font-weight: 900;
   text-decoration: none;
+}
+
+.text-status {
+  width: fit-content;
+  padding-bottom: 5px;
+  border-bottom: 2px dashed var(--line);
+  font-size: 0.84rem;
+  font-weight: 900;
+  color: var(--muted);
 }
 
 .section-actions {
@@ -1092,6 +1105,10 @@ section {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card-featured {
+    grid-column: auto;
   }
 
   .hackathon-card {
