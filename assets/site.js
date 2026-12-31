@@ -28,12 +28,12 @@ function setTheme(theme) {
   }
 
   if (themeColor) {
-    themeColor.content = theme === "dark" ? "#151515" : "#f4f1e8";
+    themeColor.content = theme === "dark" ? "#000000" : "#f5f5f2";
   }
 }
 
-const preferredDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-setTheme(getSavedTheme() || (preferredDark ? "dark" : "light"));
+// Default to 1-bit dark retro OS theme unless user explicitly chose light
+setTheme(getSavedTheme() || "dark");
 
 themeButton?.addEventListener("click", () => {
   const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
@@ -84,7 +84,7 @@ if ("IntersectionObserver" in window) {
         observer.unobserve(entry.target);
       });
     },
-    { threshold: 0.1 }
+    { threshold: 0.08 }
   );
 
   revealElements.forEach((element) => observer.observe(element));
@@ -92,15 +92,14 @@ if ("IntersectionObserver" in window) {
   revealElements.forEach((element) => element.classList.add("visible"));
 }
 
+// Respect reduced motion for embedded HyperFrames videos
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.querySelectorAll(".hf-video").forEach((video) => {
+    video.removeAttribute("autoplay");
+    video.pause();
+  });
+}
+
 document.querySelectorAll("[data-current-year]").forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
-
-window.addEventListener(
-  "pointermove",
-  (event) => {
-    root.style.setProperty("--pointer-x", `${event.clientX}px`);
-    root.style.setProperty("--pointer-y", `${event.clientY}px`);
-  },
-  { passive: true }
-);
